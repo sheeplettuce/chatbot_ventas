@@ -1,0 +1,6 @@
+fastapi==0.115.12
+uvicorn[standard]
+requests
+numpy
+scikit-learn
+python-dotenv
